@@ -26,7 +26,7 @@ def predict_flower(data: IrisInput):
     data.sepal_length,
     data.sepal_width,
     data.petal_length,
-    data.petal_width,
+    data.petal_width
   ]])
 
 prediction = model.predict(input_data)[0]
